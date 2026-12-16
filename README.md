@@ -1,6 +1,6 @@
 # HAVENCTO
 
-Founder of : https://github.com/Haven-hvn
+Founder of : https://github.com/openfilebot
 
 I build open-source infrastructure for autonomous agents. No backends holding keys. No pet infrastructure. No single point of failure.
 
